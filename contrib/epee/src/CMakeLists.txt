@@ -41,6 +41,7 @@ endif()
 target_link_libraries(epee
   PUBLIC
     crypto
+    easylogging
     ${Boost_FILESYSTEM_LIBRARY}
   PRIVATE
     ${EXTRA_LIBRARIES})
